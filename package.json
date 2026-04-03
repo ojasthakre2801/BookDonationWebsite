@@ -1,0 +1,24 @@
+{
+  "name": "book-donation-management",
+  "version": "1.0.0",
+  "description": "A simple, elegant, and professional Book Donation Management Website",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node server/server.js"
+  },
+  "keywords": [
+    "book",
+    "donation",
+    "management",
+    "website"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {}
+}
